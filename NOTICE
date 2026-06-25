@@ -1,0 +1,14 @@
+zh-mockdata
+Copyright 2026 The zh-mockdata Authors
+
+This product includes software developed by the zh-mockdata Authors.
+
+Licensed under the Apache License, Version 2.0 (the "License"); you may not use
+this file except in compliance with the License. You may obtain a copy of the
+License in the LICENSE file in this repository, or at:
+
+    http://www.apache.org/licenses/LICENSE-2.0
+
+Checksum algorithms are implemented from public national/international standards
+(GB 11643-1999, GB 32100-2015, ISO/IEC 7812-1); see CREDITS.md. All generated data
+is synthetic and does not correspond to real people, accounts, or companies.

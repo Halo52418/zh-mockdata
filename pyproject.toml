@@ -1,0 +1,44 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "zh-mockdata"
+version = "0.1.0"
+description = "Realistic Chinese (中文) mock/test data generator — names, phones, ID cards, addresses, with correct checksums. Zero dependencies, reproducible."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "Apache-2.0" }
+authors = [{ name = "Halo52418", email = "Halo52418@users.noreply.github.com" }]
+keywords = ["mock", "faker", "test-data", "chinese", "中文", "数据生成", "身份证", "data-generation"]
+classifiers = [
+    "License :: OSI Approved :: Apache Software License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Software Development :: Testing",
+]
+# Zero runtime dependencies on purpose: deterministic, reproducible, CI-safe.
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=7", "ruff>=0.4"]
+
+[project.urls]
+Homepage = "https://github.com/Halo52418/zh-mockdata"
+Issues = "https://github.com/Halo52418/zh-mockdata/issues"
+
+[project.scripts]
+zh-mockdata = "zh_mockdata.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py39"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+
+[tool.pytest.ini_options]
+addopts = "-q"
+testpaths = ["tests"]
